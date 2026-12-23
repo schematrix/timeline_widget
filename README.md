@@ -29,13 +29,20 @@ Set up the widget in this file for me.
 
 ### Use
 
-Type your tasks into the sheet. The widget only reads.
+After setup you never talk to Claude again. Open the sheet, add a row, done.
 
-| Tarih | İş | Tekrar | Not |
-|---|---|---|---|
-| date | task name | repeat | note |
+<p align="center">
+  <img src="assets/sheet.png" width="560" alt="The Google Sheet behind the widget">
+</p>
 
-`Tekrar` takes `Her hafta`, `Her ay` or `Her yıl`. Leave it empty for a single day.
+| Column | What to type |
+|---|---|
+| `Tarih` | the date. Leave it empty and the task waits in the counter, top left |
+| `İş` | a short task name |
+| `Tekrar` | `Her hafta`, `Her ay` or `Her yıl` for repeating tasks |
+| `Not` | anything. The widget ignores it |
+
+Tap the widget to open the sheet.
 
 ### Needs
 
@@ -43,4 +50,4 @@ iOS 26.4 · Claude app · Google account
 
 ---
 
-<p align="center"><sub>Schematrix</sub></p>
+<p align="center"><sub>MIT · Schematrix</sub></p>
