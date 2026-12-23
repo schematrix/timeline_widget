@@ -1,0 +1,41 @@
+{
+ "skill": "3d5867d2.471668c9",
+ "harness": "1.1",
+ "name": "İş Çizelgesi",
+ "prompt": "Google Sheets tablosuna tarih, iş ve tekrar yazıyorum. Kutunun içinde geleceğe doğru katlanarak dönen, elle çizilmiş gibi kıvrımlı tek bir çizgi olsun. İşler onun üstünde noktalarla yazsın, aynı günün işleri tek noktanın altında madde madde dursun. Bugün kırmızı noktayla ve üstünde tarihle belli olsun. Geçmiş noktalar şeftali, gelecek noktalar açık mavi olsun. Bugünden 6 ay geriye ve 6 ay ileriye oklarla gezebileyim, bir düğme bugüne döndürsün. Her hafta, her ay, her yıl tekrarlayan işleri widget kendisi çizsin. Resmi ve dini bayramlar küçük resimlerle görünsün. Tarih bekleyen işlerin sayısı noktalı bir halkayla belli olsun.",
+ "look": {
+  "level": 2,
+  "style": "Game track",
+  "idea": "Where today stands on the line of my tasks",
+  "hero": "One winding line with a stop for each task",
+  "archetype": "dots",
+  "palette": "black, white, gray, peach dots behind, sky dots ahead, red for today alone",
+  "type": "default 11 on the line, 13 in the head"
+ },
+ "hosts": [
+  "docs.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Sheets",
+  "tools": [
+   "get_values"
+  ],
+  "reads": [
+   "get_values"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
