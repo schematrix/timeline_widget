@@ -4,6 +4,24 @@ iPhone ana ekranı için bir zaman çizgisi widget'ı. Google Sheets tablosuna y
 
 Claude uygulamasının içinde çalışır. Tek başına bir uygulama değildir.
 
+İşleri liste halinde değil, zaman içinde nerede durduklarına göre görmek için yapıldı. Çizginin solunda geçmiş, sağında ve aşağısında gelecek var, kırmızı nokta bugün. Yaklaşan bir işi, bir ödemeyi ya da bir bayramı tek bakışta görürsün. İşleri widget'tan değil tablodan yönetirsin, widget yalnızca okur.
+
+## Görünüm
+
+Büyük boy
+
+<img src="gorseller/buyuk.png" width="340" alt="Büyük boy widget">
+
+Orta boy
+
+<img src="gorseller/orta.png" width="340" alt="Orta boy widget">
+
+Küçük boy ve çok büyük boy
+
+<img src="gorseller/kucuk.png" width="165" alt="Küçük boy widget"> <img src="gorseller/cok-buyuk.png" width="340" alt="Çok büyük boy widget">
+
+Görseller önizlemeden alındı, içlerindeki işler örnektir.
+
 ## Ne yapar
 
 - Her iş çizgide bir nokta. Geçmiş şeftali, gelecek açık mavi, bugün kırmızı.
@@ -28,6 +46,7 @@ Claude uygulamasının içinde çalışır. Tek başına bir uygulama değildir.
 | `widget.js` | Widget'ın kodu |
 | `widget.json` | Widget'ın ayarları ve izinleri |
 | `sablon.csv` | Tablonun boş şablonu |
+| `gorseller/` | Bu sayfadaki görseller |
 
 ## Kurulum
 
