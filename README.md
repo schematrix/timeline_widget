@@ -44,31 +44,21 @@ The widget runs inside the Claude app. It is not a standalone app.
 
 ## Install
 
-Claude does the setup for you. There is no code to write.
+One file, one message. Claude does the rest.
 
-1. Download `widget.js`, `widget.json` and `template.csv`.
-2. Connect Google Sheets and Google Drive in Claude.
-3. Start a new chat in Claude, attach the three files and paste this.
+1. Download [`timeline-widget-package.md`](timeline-widget-package.md) to your iPhone (open it, then tap the download button).
+2. In Claude, connect Google Sheets and Google Drive.
+3. Start a new chat in Claude, attach the file and send this.
 
 ```
-Set up an iPhone Home Screen widget for me from the attached files.
-
-1. Create a Google Sheets file named "İş Çizelgesi" in my Google Drive.
-   Name its tab "İşler". Fill it with the rows of the attached template.csv.
-   The columns are Tarih, İş, Tekrar, Not, in that order. Keep these names.
-   Format the Tarih column as a date shown as day.month.year (05.01.2027).
-   Add a dropdown to the Tekrar column with these options:
-   Tek sefer, Her hafta, Her ay, Her yıl.
-2. In widget.js, replace TABLO_KIMLIGINI_BURAYA_YAZ with the ID of that new
-   sheet. Change nothing else in the code.
-3. Install widget.js and widget.json as an iPhone widget.
-   Keep its look and its behavior exactly as they are.
+Set up the widget in this file for me.
 ```
 
-4. When Claude is done, open that chat in the Claude app on your iPhone.
-5. Tap the widget's card. Tap Review or Allow if it asks.
-6. Touch and hold the Home Screen, tap Edit, Add Widget, Claude, and add "Widgets".
-7. Touch and hold the new widget, tap Edit Widget and choose "İş Çizelgesi".
+Claude creates your sheet, points the widget at it and installs it. Then:
+
+4. Tap the widget's card in the chat. Tap Review or Allow if it asks.
+5. Touch and hold the Home Screen, tap Edit, Add Widget, Claude, and add "Widgets".
+6. Touch and hold the new widget, tap Edit Widget and choose "İş Çizelgesi".
 
 > This install path has not been tried on a second account yet. If Claude gets stuck, show it the error message as it is.
 
@@ -96,9 +86,12 @@ A repeating task starts on the date you enter. A change in the sheet reaches the
 
 | File | Purpose |
 |---|---|
+| `timeline-widget-package.md` | Everything in one file. This is the only file you need to install |
 | `widget.js` | The widget's code |
 | `widget.json` | Its settings and permissions |
 | `template.csv` | An empty sheet to start from |
+
+The three files below the package are the same content, kept apart for reading and editing.
 
 ---
 
